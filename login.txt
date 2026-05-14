@@ -1,0 +1,7 @@
+INFO: User login successful
+WARNING: Invalid password attempt
+ERROR: Database connection failed
+INFO: User logout
+WARNING: Session timeout
+ERROR: Authentication error
+
